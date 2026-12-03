@@ -1,0 +1,6 @@
+{
+  "name": "Flora Bliss | فلورا بلس",
+  "description": "منيو إلكتروني فاخر للعصائر الطبيعية والمثلجات والحلويات الحرفية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

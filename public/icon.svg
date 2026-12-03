@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="fb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B7A4D" />
+      <stop offset="55%" stop-color="#075233" />
+      <stop offset="100%" stop-color="#032B1A" />
+    </linearGradient>
+    <linearGradient id="fb-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="45%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="fb-nectar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#fb-bg)" />
+
+  <!-- Architectural Octagonal Botanical Frame -->
+  <circle cx="256" cy="256" r="204" fill="none" stroke="url(#fb-gold)" stroke-width="3" opacity="0.45" />
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.14" />
+
+  <!-- Golden Nectar Sun / Pearl Crest -->
+  <circle cx="256" cy="116" r="16" fill="url(#fb-gold)" />
+
+  <!-- Symmetrical Botanical Leaves -->
+  <path
+    d="M256 196 C250 152 214 128 172 134 C178 174 214 198 256 196 Z"
+    fill="#A7F3D0"
+    opacity="0.92"
+  />
+  <path
+    d="M256 196 C262 152 298 128 340 134 C334 174 298 198 256 196 Z"
+    fill="url(#fb-gold)"
+    opacity="0.95"
+  />
+  <path
+    d="M256 196 L256 144"
+    stroke="#042E1C"
+    stroke-width="3"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+
+  <!-- Sculpted Crystal Chalice -->
+  <path
+    d="M174 206 H338 L314 338 C310 362 288 378 264 378 H248 C224 378 202 362 198 338 L174 206 Z"
+    fill="#FFFFFF"
+    fill-opacity="0.96"
+  />
+  <!-- Nectar Fill Inside Chalice -->
+  <path
+    d="M188 256 C214 242 238 268 256 256 C274 244 298 262 324 252 L310 334 C307 352 290 364 272 364 H240 C222 364 205 352 202 334 L188 256 Z"
+    fill="url(#fb-nectar)"
+  />
+  <!-- Chalice Stem & Foot -->
+  <path d="M256 378 V414 M218 416 H294" stroke="url(#fb-gold)" stroke-width="12" stroke-linecap="round" />
+</svg>
